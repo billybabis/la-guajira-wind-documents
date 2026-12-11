@@ -4,7 +4,7 @@
             "filename": "Res-02059-16-Nov-2018.pdf",
             "last_updated": "December 11, 2026"
         },
-        "Res No. 813 del 19/03/2026": {
+        "Resolución No. 000813": {
             "filename": "Res-000813-19-Mar-2026.pdf",
             "last_updated": "December 11, 2026"
         }
@@ -14,7 +14,7 @@
             "filename": "Res-02059-16-Nov-2018.pdf",
             "last_updated": "December 11, 2026"
         },
-        "Res No. 813 del 19/03/2026": {
+        "Resolución No. 000813": {
             "filename": "Res-000813-19-Mar-2026.pdf",
             "last_updated": "December 11, 2026"
         }
@@ -28,7 +28,7 @@
             "filename": "1278186_201982ResolucionotorgaLAEOLOSVFinal2.pdf",
             "last_updated": "June 19, 2025"
         },
-        "Res No 951 del 27/03/2026": {
+        "Resolución No. 000951": {
             "filename": "Res-000951-27-Mar-2026.pdf",
             "last_updated": "December 11, 2026"
         }
@@ -70,7 +70,7 @@
             "filename": "RESOLUCION 1117 DE 1 JUNIO DE 2018.pdf",
             "last_updated": "June 19, 2025"
         },
-        "AUTO No. 117": {
+        "AUTO No. 177": {
             "filename": "Auto-177-de-2022-INT-1691-de-2021-Requerimiento-por-seguimiento-Parque-eolico-Camelia-2.pdf",
             "last_updated": "June 19, 2025"
         },
@@ -84,7 +84,7 @@
         }
     },
     "Camelias": {
-        "Res No. 2329 del 30/09/2025": {
+        "Resolución No. 002329": {
             "filename": "Res-002329-30-Sep-2025.pdf",
             "last_updated": "December 11, 2026"
         },
@@ -120,7 +120,7 @@
         }
     },
     "Sirius": {
-        "Res No 682 del 09/03/2026": {
+        "Resolución No. 000682": {
             "filename": "Res-000682-09-Mar-2026.pdf",
             "last_updated": "December 11, 2026"
         }
@@ -152,8 +152,34 @@
         }
     },
     "El Ahumado": {
-        "Res No. 01074 del 29/07/2020": {
+        "Resolución No. 01074": {
             "filename": "Res-001074-29-Jul-2020.pdf",
+            "last_updated": "December 11, 2026"
+        }
+    },
+    "Aura II (anteriormente Beta)": {
+        "Resolución No. 01554": {
+            "filename": "07-09-2021-anla-res-01554-2092021.pdf",
+            "last_updated": "June 19, 2025"
+        },
+        "Resolución No. 01555": {
+            "filename": "1278186_201982ResolucionotorgaLAEOLOSVFinal2.pdf",
+            "last_updated": "June 19, 2025"
+        },
+        "Resolución No. 000951": {
+            "filename": "Res-000951-27-Mar-2026.pdf",
+            "last_updated": "December 11, 2026"
+        }
+    },
+    "Casa Eléctrica": {
+        "Resolución No. 00666": {
+            "filename": "1780518_2022329RESOLUCION AJUSTADA Y COMPILADA-LAV0067.pdf",
+            "last_updated": "December 11, 2026"
+        }
+    },
+    "JK1 y JK2 (antes Casa Eléctrica)": {
+        "Resolución No. 00666": {
+            "filename": "1780518_2022329RESOLUCION AJUSTADA Y COMPILADA-LAV0067.pdf",
             "last_updated": "December 11, 2026"
         }
     }
