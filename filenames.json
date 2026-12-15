@@ -1,10 +1,4 @@
 {
-    "Alpha": {
-        "Resolución No. 02059": {
-            "filename": "Res-02059-16-Nov-2018.pdf",
-            "last_updated": "December 11, 2026"
-        }
-    },
     "Aura I (anteriormente Alpha)": {
         "Resolución No. 02059": {
             "filename": "Res-02059-16-Nov-2018.pdf",
@@ -12,66 +6,6 @@
         },
         "Resolución No. 000813": {
             "filename": "Res-000813-19-Mar-2026.pdf",
-            "last_updated": "December 11, 2026"
-        }
-    },
-    "Beta": {
-        "Resolución No. 01554": {
-            "filename": "07-09-2021-anla-res-01554-2092021.pdf",
-            "last_updated": "June 19, 2025"
-        },
-        "Resolución No. 01555": {
-            "filename": "1278186_201982ResolucionotorgaLAEOLOSVFinal2.pdf",
-            "last_updated": "June 19, 2025"
-        }
-    },
-    "Camelia": {
-        "Resolución No. 00128": {
-            "filename": "RESOLUCIÓN No. 0128 DEL 26 DE ENERO DE 2018.pdf",
-            "last_updated": "June 19, 2025"
-        },
-        "AUTO No. 176": {
-            "filename": "Auto-176-de-2022-INT-1690-de-2021-Requerimiento-por-seguimiento-Parque-eolico-Camelia.pdf",
-            "last_updated": "June 19, 2025"
-        },
-        "Resolución No. 002962": {
-            "filename": "Camelias_2289291_202456FINAL_AUTOSUSPENDETERMINOS_DANCP-LAM9338-00.pdf",
-            "last_updated": "December 11, 2026"
-        },
-        "AUTO No. 000086": {
-            "filename": "Camelias_2212191_2024112ML_LAM9338-00RevccBP.pdf",
-            "last_updated": "December 11, 2026"
-        }
-    },
-    "Camelia I": {
-        "Resolución No. 2529": {
-            "filename": "RESOLUCIÓN No. 2529 DEL 29 DE DICIEMBRE DE 2016.pdf",
-            "last_updated": "June 19, 2025"
-        },
-        "Resolución No. 002962": {
-            "filename": "Camelias_2289291_202456FINAL_AUTOSUSPENDETERMINOS_DANCP-LAM9338-00.pdf",
-            "last_updated": "December 11, 2026"
-        },
-        "AUTO No. 000086": {
-            "filename": "Camelias_2212191_2024112ML_LAM9338-00RevccBP.pdf",
-            "last_updated": "December 11, 2026"
-        }
-    },
-    "Camelia II": {
-        "Resolución No. 01117": {
-            "filename": "RESOLUCION 1117 DE 1 JUNIO DE 2018.pdf",
-            "last_updated": "June 19, 2025"
-        },
-        "AUTO No. 177": {
-            "filename": "Auto-177-de-2022-INT-1691-de-2021-Requerimiento-por-seguimiento-Parque-eolico-Camelia-2.pdf",
-            "last_updated": "June 19, 2025"
-        },
-        "Resolución No. 002962": {
-            "filename": "Camelias_2289291_202456FINAL_AUTOSUSPENDETERMINOS_DANCP-LAM9338-00.pdf",
-            "last_updated": "December 11, 2026"
-        },
-        "AUTO No. 000086": {
-            "filename": "Camelias_2212191_2024112ML_LAM9338-00RevccBP.pdf",
             "last_updated": "December 11, 2026"
         }
     },
